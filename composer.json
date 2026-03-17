@@ -1,5 +1,5 @@
 {
-  "name": "redsky/microservice-api",
+  "name": "redsky/microservice",
   "description": "PHP Onion API Resti",
   "type": "project",
   "require": {
